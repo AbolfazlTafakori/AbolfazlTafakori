@@ -71,7 +71,7 @@ Almost everything I build is self-hosted. My projects ship with a one-command in
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/AbolfazlTafakori/w-ui">w-ui</a> <sub>· Go · 62 ★</sub></h3>
+      <h3>🛡️ <a href="https://github.com/AbolfazlTafakori/w-ui">w-ui</a> <sub>· Go · 66 ★ </sub></h3>
       <p>WireGuard, AmneziaWG and OpenVPN panel for selling access — kernel-enforced quotas, expiry, device limits, subscription pages, Telegram bot, one-command install.</p>
     </td>
     <td width="50%" valign="top">
