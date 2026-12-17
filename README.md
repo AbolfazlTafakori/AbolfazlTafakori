@@ -26,7 +26,7 @@ Almost everything I build is self-hosted. My projects ship with a one-command in
 <ul>
   <li>🎓 <b>Computer Engineering</b> at Semnan University</li>
   <li>🧑‍💻 <b>Backend Freelance</b> — 2025 → Present</li>
-  <li>🐹 Also shipping in <b>Go</b> — see <a href="https://github.com/AbolfazlTafakori/w-ui">w-ui</a> (62 ★)</li>
+  <li>🐹 Also shipping in <b>Go</b> — see <a href="https://github.com/AbolfazlTafakori/w-ui">w-ui</a> (68 ★)</li>
   <li>🌍 Open to remote backend roles (UTC+3:30)</li>
 </ul>
 
